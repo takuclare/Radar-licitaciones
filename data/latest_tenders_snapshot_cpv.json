@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-02T18:30:49.649955Z",
+  "generated_at_utc": "2026-12-03T19:32:55.449371Z",
   "data_excel": "TRABAJOS AIRIA.xlsx",
   "company_corpus_len": 609,
   "limit_per_feed": 3000,
   "max_feed_pages": 15,
   "only_last_days": 15,
   "exclude_deadline_soon_days": 2,
-  "feed_entries": 6000,
+  "feed_entries": 0,
   "mode": "only_cpv_airia",
   "detected_count": 0,
   "rows": []
